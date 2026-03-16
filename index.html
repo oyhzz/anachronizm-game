@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Охотник за Анахронизмами</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- === ТИТУЛЬНЫЙ ЭКРАН === -->
+    <div id="start-screen" class="screen active">
+        <div class="content-box">
+            <h1>🕵️‍♂️ Охотник за Анахронизмами</h1>
+            <p class="description">
+                Добро пожаловать в путешествие во времени!<br><br>
+                Нейросети немного пошалили и добавили современные предметы на старинные фотографии.<br>
+                Твоя задача — найти все <b>анахронизмы</b> (смартфоны, часы, наушники и т.д.) до того, как история будет окончательно сломана!
+            </p>
+            <ul class="rules">
+                <li>🔍 Кликай по картинке, чтобы искать предметы.</li>
+                <li>✅ Предметы невидимы, пока ты на них не попадешь.</li>
+                <li>⏱️ Найди все артефакты на каждом уровне.</li>
+            </ul>
+            <button id="start-btn" class="big-btn">НАЧАТЬ ИГРУ 🚀</button>
+        </div>
+    </div>
+
+    <!-- === ИГРОВОЙ ЭКРАН === -->
+    <div id="game-screen" class="screen hidden">
+        <div class="game-container">
+            <!-- Заголовок убрали, оставили только статистику -->
+            <div class="stats">
+                <span>Уровень: <b id="level-num">1</b></span>
+                <span>Найдено: <b id="found-count">0</b>/<b id="total-count">0</b></span>
+            </div>
+            
+            <div class="image-wrapper" id="game-area">
+                <img id="current-image" src="" alt="Историческое фото">
+            </div>
+        </div>
+    </div>
+
+    <!-- === МОДАЛЬНОЕ ОКНО (ПОБЕДА/УРОВЕНЬ) === -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-window">
+            <h2 id="modal-title">🎉 Уровень пройден!</h2>
+            <p id="modal-text">Все анахронизмы найдены.</p>
+            <button id="modal-next-btn">Следующий уровень ➡️</button>
+        </div>
+    </div>
+
+        <!-- Аудио плеер (скрытый) -->
+    <audio id="bg-music" loop>
+        <source src="background.mp3" type="audio/mpeg">
+        Ваш браузер не поддерживает аудио.
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
